@@ -1,0 +1,150 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "YaidRegistry",
+  "sourceName": "contracts/YaidRegistry.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "bytes32",
+          "name": "credentialId",
+          "type": "bytes32"
+        }
+      ],
+      "name": "CredentialRevoked",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "bytes32",
+          "name": "didHash",
+          "type": "bytes32"
+        }
+      ],
+      "name": "DIDRegistered",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "bytes32",
+          "name": "didHash",
+          "type": "bytes32"
+        }
+      ],
+      "name": "DIDRevoked",
+      "type": "event"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "",
+          "type": "bytes32"
+        }
+      ],
+      "name": "activeDIDs",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "issuer",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "didHash",
+          "type": "bytes32"
+        }
+      ],
+      "name": "registerDID",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "credentialId",
+          "type": "bytes32"
+        }
+      ],
+      "name": "revokeCredential",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "",
+          "type": "bytes32"
+        }
+      ],
+      "name": "revokedCredentials",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x60a0604052348015600e575f5ffd5b50336080526080516102bc6100385f395f8181605e0152818161012401526101d001526102bc5ff3fe608060405234801561000f575f5ffd5b5060043610610055575f3560e01c80631d14384814610059578063249b92a01461009d57806341a132dc146100cf578063ad1a47c8146100f1578063ca6eec7814610106575b5f5ffd5b6100807f000000000000000000000000000000000000000000000000000000000000000081565b6040516001600160a01b0390911681526020015b60405180910390f35b6100bf6100ab36600461026f565b60016020525f908152604090205460ff1681565b6040519015158152602001610094565b6100bf6100dd36600461026f565b5f6020819052908152604090205460ff1681565b6101046100ff36600461026f565b610119565b005b61010461011436600461026f565b6101c5565b336001600160a01b037f000000000000000000000000000000000000000000000000000000000000000016146101835760405162461bcd60e51b815260206004820152600a6024820152693737ba1034b9b9bab2b960b11b60448201526064015b60405180910390fd5b5f81815260208190526040808220805460ff191660011790555182917f17575ac554949c9b716d721e058ec20e6504f81b8a4654da825ea719c238a35591a250565b336001600160a01b037f0000000000000000000000000000000000000000000000000000000000000000161461022a5760405162461bcd60e51b815260206004820152600a6024820152693737ba1034b9b9bab2b960b11b604482015260640161017a565b5f818152600160208190526040808320805460ff19169092179091555182917f3cc2375f3fc7711ba27361cde93880f578742f9f050acee766bed662d117ba7291a250565b5f6020828403121561027f575f5ffd5b503591905056fea26469706673582212204b9bfadfc865b7e1abfc45c7357dae8ddfad620fc3c1c3282488909a4ee9414364736f6c634300081c0033",
+  "deployedBytecode": "0x608060405234801561000f575f5ffd5b5060043610610055575f3560e01c80631d14384814610059578063249b92a01461009d57806341a132dc146100cf578063ad1a47c8146100f1578063ca6eec7814610106575b5f5ffd5b6100807f000000000000000000000000000000000000000000000000000000000000000081565b6040516001600160a01b0390911681526020015b60405180910390f35b6100bf6100ab36600461026f565b60016020525f908152604090205460ff1681565b6040519015158152602001610094565b6100bf6100dd36600461026f565b5f6020819052908152604090205460ff1681565b6101046100ff36600461026f565b610119565b005b61010461011436600461026f565b6101c5565b336001600160a01b037f000000000000000000000000000000000000000000000000000000000000000016146101835760405162461bcd60e51b815260206004820152600a6024820152693737ba1034b9b9bab2b960b11b60448201526064015b60405180910390fd5b5f81815260208190526040808220805460ff191660011790555182917f17575ac554949c9b716d721e058ec20e6504f81b8a4654da825ea719c238a35591a250565b336001600160a01b037f0000000000000000000000000000000000000000000000000000000000000000161461022a5760405162461bcd60e51b815260206004820152600a6024820152693737ba1034b9b9bab2b960b11b604482015260640161017a565b5f818152600160208190526040808320805460ff19169092179091555182917f3cc2375f3fc7711ba27361cde93880f578742f9f050acee766bed662d117ba7291a250565b5f6020828403121561027f575f5ffd5b503591905056fea26469706673582212204b9bfadfc865b7e1abfc45c7357dae8ddfad620fc3c1c3282488909a4ee9414364736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {
+    "3": [
+      {
+        "length": 32,
+        "start": 94
+      },
+      {
+        "length": 32,
+        "start": 292
+      },
+      {
+        "length": 32,
+        "start": 464
+      }
+    ]
+  },
+  "inputSourceName": "project/contracts/YaidRegistry.sol",
+  "buildInfoId": "solc-0_8_28-87c1f59c4d531fa1c7ec747bbdfc422d65b3ad50"
+}
