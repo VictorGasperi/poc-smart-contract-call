@@ -9,10 +9,15 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "did-jwt": "^8.0.18",
+    "did-jwt-vc": "^4.0.16",
+    "did-resolver": "^5.0.1",
     "dotenv": "^17.4.2",
+    "elliptic": "^6.6.1",
     "ethers": "^6.16.0"
   },
   "devDependencies": {
+    "@types/elliptic": "^6.4.18",
     "@types/node": "^25.8.0",
     "tsx": "^4.22.0",
     "typescript": "^6.0.3"
