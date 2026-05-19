@@ -32,7 +32,7 @@ console.log(`USER DID : ${userKeyPair.did}`)
 const document: Document = {
   name: 'João da Silva',
   cpf: '123.456.789-00',
-  birthDate: '2015-05-10',
+  birthDate: '20-05-10',
   nationality: 'Brasileira'
 }
 
